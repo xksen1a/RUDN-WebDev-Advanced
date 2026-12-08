@@ -1,17 +1,14 @@
 {
   "cards": [
     {
-      "title": "ghjk",
-      "isDone": false,
-      "isUrgent": false,
-      "id": "G2SG0_3GiZ4"
+      "id": "1",
+      "title": "Тестовая активная задача",
+      "isDone": false
     },
     {
-      "title": "poi[oh",
-      "isDone": false,
-      "isUrgent": false,
-      "id": "fZvcE8yl8DU"
+      "id": "2",
+      "title": "Тестовая выполненная задача",
+      "isDone": true
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
